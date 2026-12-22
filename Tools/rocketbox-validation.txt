@@ -1,0 +1,11 @@
+Validation completed in Unity 2022.3.62f1, scene 15_VRDesktopAvatar.
+Character: Microsoft Rocketbox Female_Adult_01 facial export.
+Original mannequin objects are retained and disabled.
+Standard materials; 2048 texture import limit; active skinned mesh 6416 vertices.
+Native idle curves mapped by bone name; position/scale curves normalized to preserve proportions.
+Mouth follows current patient AudioClip samples, independently of output volume.
+Blink uses the two ARKit eye blink shapes.
+Runtime check: idle motion, blink, mouth response, mouth returning to rest and zero root drift passed.
+Unity speech sample -> Jan -> Kokoro -> original patient AudioSource returned audio successfully.
+Lip sync is amplitude based, not phoneme aligned. Head gaze tracking is not included.
+Source and MIT notice: Assets/ThirdParty/MicrosoftRocketbox/LICENSE.md and IMPORT-NOTES.txt.

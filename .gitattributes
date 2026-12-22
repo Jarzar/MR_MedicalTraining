@@ -1,0 +1,21 @@
+* text=auto
+*.cs text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.meta text eol=lf
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text=auto
+*.ps1 text eol=crlf
+*.fbx binary
+*.FBX binary
+*.png binary
+*.jpg binary
+*.tga binary
+*.wav binary
+*.dll binary
+*.task binary
+*.tflite binary

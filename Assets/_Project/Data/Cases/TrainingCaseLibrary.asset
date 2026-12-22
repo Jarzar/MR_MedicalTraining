@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b8c2d9b68736964281ad11d277a68d6, type: 3}
+  m_Name: TrainingCaseLibrary
+  m_EditorClassIdentifier: 
+  cases:
+  - {fileID: 11400000, guid: 668791e1c7ec2354f82f4e557760c547, type: 2}
+  - {fileID: 11400000, guid: 85beae58cb102464f8663b5ddf597a22, type: 2}
+  - {fileID: 11400000, guid: d436d39d907a0a94fa1723b06610b634, type: 2}

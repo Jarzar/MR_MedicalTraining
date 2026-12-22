@@ -1,0 +1,64 @@
+# Unity generated data (retain Assets and every relevant .meta)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]ackup/
+/MemoryCaptures/
+/Recordings/
+
+# IDE/OS generated files
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# Python environments and caches, including legacy environments under Assets
+**/.venv*/
+**/.venv*.meta
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloadable AI weights and caches; the small legacy Unity models remain tracked
+**/*.gguf
+/AIModels/
+/Tools/.speech_models/
+/Tools/TTSVoices/**/*.onnx
+/Tools/TTSVoices/**/*.bin
+/Tools/TTSVoices/**/*.onnx.json
+*.part
+*.download
+
+# Local logs, recording attempts and generated evaluation/test output
+*.log
+/Tools/*.wav
+/Tools/PatientDialogue/endpoint-smoke.json
+/Tools/PatientDialogue/*-dialogues.json
+/Tools/PatientDialogue/production-dialogues.json
+/EvaluationResults/
+/TrainingLogs/
+/Metrics/
+
+# Credentials/local overrides
+.env
+.env.*
+!.env.example
+*.keystore
+*.pfx
+*.p12
+
+# Distribution archives at the repository root
+/*.zip
+/*.7z
+/*.unitypackage

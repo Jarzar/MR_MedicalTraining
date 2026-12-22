@@ -1,0 +1,36 @@
+{
+  "models": [
+    {
+      "component": "Kokoro",
+      "file": "kokoro-v1.0.onnx",
+      "destination": "Tools/TTSVoices/Kokoro/kokoro-v1.0.onnx",
+      "bytes": 325505369,
+      "sha256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+      "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx"
+    },
+    {
+      "component": "Kokoro",
+      "file": "voices-v1.0.bin",
+      "destination": "Tools/TTSVoices/Kokoro/voices-v1.0.bin",
+      "bytes": 28214398,
+      "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+      "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin"
+    },
+    {
+      "component": "Jan/Qwen",
+      "file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "destination": "Import a stable local path into Jan",
+      "bytes": 2497280448,
+      "sha256": "8cdb57cbb880d313736a9bc4e3d3d2485f145b5e19cf33783746e753e82641fc",
+      "url": "https://huggingface.co/lmstudio-community/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+    },
+    {
+      "component": "Faster-Whisper",
+      "model": "base.en",
+      "repository": "Systran/faster-whisper-base.en",
+      "sourceMachineRevision": "3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+      "destination": "Tools/.speech_models",
+      "download": "Automatic on first speech_server startup; internet required"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Microsoft Rocketbox, Female_Adult_01 (facial export)
+Source: https://github.com/microsoft/Microsoft-Rocketbox
+License: MIT; see LICENSE.md, Copyright (c) 2020 Microsoft.
+Imported: facial FBX, body/head color and normal maps, opacity texture,
+and f_idle_breathe_01.max.fbx. Original source files retained.
+Project setup: scene 15_VRDesktopAvatar; generated materials use Standard shader.
+Eye blink: paired ARKit shapes AK_09/AK_10. Mouth: AK_25_JawOpen.
+Mouth opening follows the patient AudioSource RMS; no phoneme alignment.

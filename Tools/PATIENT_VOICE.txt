@@ -1,0 +1,32 @@
+HISTORICAL SOURCE-MACHINE NOTES. See the root README.md for portable setup.
+AI weights and the legacy Piper environment are not included in this GitHub copy.
+
+Patient voice: Kokoro-82M v1.0, af_heart (female American English).
+Full-precision ONNX model; CPU, 4 threads; speed 1.0.
+Unity endpoint stays http://127.0.0.1:5004/synthesize.
+
+Start from PowerShell:
+  & 'E:\Unity\MR_MedicalTraining\Tools\start_patient_voice.ps1'
+Check: http://127.0.0.1:5004/health
+Do not start the previous Piper command at the same time on port 5004.
+Only one patient voice server should run on that port.
+
+Previous Piper files and virtual environment remain available.
+To revert, stop Kokoro then run start_patient_voice_piper.ps1.
+No Unity Inspector changes are required.
+
+Model source and license (Apache 2.0):
+https://huggingface.co/hexgrad/Kokoro-82M
+Voice documentation:
+https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+ONNX runtime adapter (MIT) and model export:
+https://github.com/thewh1teagle/kokoro-onnx
+https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1
+
+Selection is based on documented voice quality and local compatibility.
+Naturalness still requires subjective listening. Very short utterances can
+sound less natural; this is a documented Kokoro limitation.
+Initial local tests: three replies produced valid PCM16 WAV at 24 kHz;
+2-thread synthesis 2.03-2.76 seconds versus Piper 0.16-0.25 seconds.
+4-thread repeated test: 1.96-2.00 seconds (one 15-word reply).
+These are synthesis times, excluding Jan and speech recognition.

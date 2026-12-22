@@ -1,0 +1,17 @@
+[
+  {
+    "file": "Qwen3_LICENSE.txt",
+    "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/raw/main/LICENSE",
+    "bytes": 11343
+  },
+  {
+    "file": "Kokoro_LICENSE.txt",
+    "source": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "bytes": 11358
+  },
+  {
+    "file": "Whisper_LICENSE.txt",
+    "source": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+    "bytes": 1063
+  }
+]

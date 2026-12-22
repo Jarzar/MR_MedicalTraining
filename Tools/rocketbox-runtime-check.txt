@@ -1,0 +1,1 @@
+AVATAR_MOTION_OK: mouthPeak=24.91172, blinkPeak=97.17696, boneMotion=11.69241, rootDrift=0, mouthRest=2.802597E-45; camera=(-3.18, 2.08, -3.44); head=(-0.45, 1.49, -3.44)

@@ -1,0 +1,11 @@
+{
+  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "source": "https://huggingface.co/lmstudio-community/Qwen3-4B-Instruct-2507-GGUF",
+  "baseModel": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
+  "sha256": "8cdb57cbb880d313736a9bc4e3d3d2485f145b5e19cf33783746e753e82641fc",
+  "license": "Apache-2.0",
+  "janContextSize": 4096,
+  "janGpuLayers": 99,
+  "janPromptCacheRamMiB": 512,
+  "janMaxLoadedModels": 1
+}
